@@ -1,8 +1,8 @@
 # Tide & Timber — dusk lake fishing
 
-![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
-![rank](https://make.fun/badge/best-fishing-game-20261213-1200/azkia13/best-fishing-game-20261213-01/rank.svg)
-![reward](https://make.fun/badge/best-fishing-game-20261213-1200/azkia13/best-fishing-game-20261213-01/reward.svg)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/azkia13/best-fishing-game-20261213-01/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/azkia13/best-fishing-game-20261213-01/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 Entry for the make.fun bounty **Make the best fishing game**:
 https://make.fun/bounty/best-fishing-game-20261213-1200
